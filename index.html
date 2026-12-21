@@ -115,11 +115,12 @@ main>section{max-width:1100px;margin:0 auto}
 #cfs img{width:min(200px,52vw);height:auto;animation:zin .9s cubic-bezier(.2,.8,.2,1) both}
 #cfs b{font-size:12px;font-weight:600;letter-spacing:.32em;padding-left:.32em;color:#04264f;animation:rise .7s ease .35s both;text-align:center}
 #cfs.out{opacity:0;pointer-events:none}
-#sp{position:fixed;inset:0;z-index:10;background:radial-gradient(circle at 50% 42%,#0b3d78 0,#04264f 68%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:opacity .6s ease,transform .6s cubic-bezier(.4,0,.2,1)}
+#sp{position:fixed;inset:0;z-index:10;background:#04264f;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:opacity .6s ease,transform .6s cubic-bezier(.4,0,.2,1)}
 #sp.out{opacity:0;transform:scale(1.1)}
-#sp img{width:124px;height:124px;object-fit:contain;filter:drop-shadow(0 16px 30px rgba(0,0,0,.4))}
-#sp .wm{margin-top:28px;font-size:42px}
-#sp em{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 52px);text-align:center;font-style:normal;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#9fb6d6}
+#sp img{width:min(136px,35vw);height:auto;object-fit:contain;border-radius:22%}
+#sp .wm{margin-top:32px;font-size:clamp(40px,12vw,50px)}
+#sp .wm span{font-weight:400}
+#sp em{margin-top:26px;text-align:center;font-style:normal;font-size:15px;letter-spacing:.01em;color:#8ea6c8}
 #sp img,#sp .wm,#sp em{opacity:0}
 #sp.go img{animation:zin .9s cubic-bezier(.2,.8,.2,1) both}
 #sp.go .wm{animation:rise .8s ease .2s both}
