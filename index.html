@@ -115,10 +115,10 @@ main>section{max-width:1100px;margin:0 auto}
 #cfs img{width:min(200px,52vw);height:auto;animation:zin .9s cubic-bezier(.2,.8,.2,1) both}
 #cfs b{font-size:12px;font-weight:600;letter-spacing:.32em;padding-left:.32em;color:#04264f;animation:rise .7s ease .35s both;text-align:center}
 #cfs.out{opacity:0;pointer-events:none}
-#sp{position:fixed;inset:0;z-index:10;background:#04264f;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:opacity .6s ease,transform .6s cubic-bezier(.4,0,.2,1)}
+#sp{position:fixed;inset:0;z-index:10;background:linear-gradient(180deg,#00589f 0%,#003c74 48%,#001b3d 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:opacity .6s ease,transform .6s cubic-bezier(.4,0,.2,1)}
 #sp.out{opacity:0;transform:scale(1.1)}
-#sp img{width:min(136px,35vw);height:auto;object-fit:contain;border-radius:22%}
-#sp .wm{margin-top:32px;font-size:clamp(40px,12vw,50px)}
+#sp img{width:min(210px,54vw);height:auto;object-fit:contain}
+#sp .wm{margin-top:14px;font-size:clamp(40px,12vw,50px)}
 #sp .wm span{font-weight:400}
 #sp em{margin-top:26px;text-align:center;font-style:normal;font-size:15px;letter-spacing:.01em;color:#8ea6c8}
 #sp img,#sp .wm,#sp em{opacity:0}
@@ -250,7 +250,7 @@ body{display:block}
 </head>
 <body>
 <div id="cfs"><img src="cfs-logo.png" alt="Creative Foundation Software" onerror="this.remove()"><b>CREATIVE FOUNDATION SOFTWARE</b></div>
-<div id="sp"><img src="logo.png" alt=""><b class="wm"><strong>Afro</strong><span>Desk</span></b><em>Developed by Last Dulani</em></div>
+<div id="sp"><img src="buffalo.png" alt=""><b class="wm"><strong>Afro</strong><span>Desk</span></b><em>Developed by Last Dulani</em></div>
 <header><img src="logo.png" alt="AfroDesk logo"><b class="wm"><strong>Afro</strong><span>Desk</span></b><button class="tg" id="tg" aria-label="Switch between light and dark mode"><svg class="sn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="mn" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button></header>
 <nav class="steps"><button id="k1">1 Type</button><button id="k2">2 Text</button><button id="k3">3 Layout</button></nav>
 <main>
@@ -650,7 +650,7 @@ setTh();$('#tg').onclick=()=>{th=th==='d'?'l':'d';setTh()};
 fill();go(W.text.trim()?2:1);
 (()=>{const cf=$('#cfs'),sp=$('#sp');
  setTimeout(()=>{cf.classList.add('out');sp.classList.add('go');setTimeout(()=>cf.remove(),600)},1500);
- setTimeout(()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),650)},3400)})();
+ setTimeout(()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),650)},3500)})();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js');
 </script>
 </body>
